@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* BAT Dark Theme (default) */
+    --background: 0 0% 4%;           /* deep-obsidian #0A0A0A */
+    --foreground: 40 22% 93%;        /* cloud-dancer #F0EEE9 */
+    --card: 228 67% 7%;              /* slate-ui #06091c */
+    --card-foreground: 40 22% 93%;
+    --border: 228 30% 15%;
+    --input: 228 30% 15%;
+    --primary: 33 45% 60%;           /* warm-sand #C9A46B */
+    --primary-foreground: 0 0% 4%;
+    --secondary: 228 40% 12%;
+    --secondary-foreground: 40 22% 93%;
+    --muted: 228 40% 12%;
+    --muted-foreground: 40 10% 60%;
+    --accent: 33 45% 60%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 33 45% 60%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground font-hanken antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-unbounded;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #06091c; }
+::-webkit-scrollbar-thumb { background: #C9A46B40; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #C9A46B80; }
+
+/* Subtle grid background pattern */
+.bg-pattern-grid {
+  background-image:
+    linear-gradient(rgba(201, 164, 107, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 164, 107, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
